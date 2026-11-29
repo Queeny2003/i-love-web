@@ -91,6 +91,20 @@
           <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade">MDN – CSS Cascade</a>,
           <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity">MDN – Specificity</a></p>
       </details>
+        <summary>CSS Custom Properties</summary>
+        <p>Custom Properties zijn eigenlijk variabelen in CSS. Hiermee kun je bepaalde waarden opslaan en op meerdere plekken opnieuw gebruiken.</p>
+        <pre>:root {
+            --kleur-paars: #6b2d8f;
+            --kleur-wit: #ffffff;
+            --kleur-tekst: #1a1a1a;
+          }
+
+          body { color: var(--kleur-tekst); }
+          button { background-color: var(--kleur-paars); }
+        </pre>
+        <p>Het voordeel hiervan is dat je niet steeds dezelfde kleur hoeft op te zoeken en in te vullen. Als je de kleur wilt veranderen, hoef je dit alleen bovenaan bij de variabele aan te passen.</p>
+        <p>Handige website: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties">MDN – CSS Custom Properties</a></p>
+      </details>
     </main>
 
     <!-- Footer -->
