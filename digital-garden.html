@@ -79,6 +79,18 @@
         <p>Het voordeel hiervan is dat je code overzichtelijker wordt en browsers en hulpmiddelen beter begrijpen hoe je website is opgebouwd.</p>
         <p>Handige website: <a href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics">MDN – Semantics</a></p>
       </details>
+        <summary>CSS cascade en specificity</summary>
+        <p>De CSS cascade bepaalt welke CSS-regel uiteindelijk wordt gebruikt als meerdere regels invloed hebben op hetzelfde element.</p>
+        <p>Specificity bepaalt hoe sterk een CSS-selector is. Een ID-selector heeft bijvoorbeeld meer prioriteit dan een class-selector.</p>
+        <pre>p { color: blue; }
+          .tekst { color: purple; }
+          #intro { color: red; }
+        </pre>
+        <p>Als een paragraaf zowel de class tekst als het ID intro heeft, wordt de tekst rood omdat een ID-selector een hogere specificity heeft dan een class-selector.</p>
+        <p>Handige websites:
+          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade">MDN – CSS Cascade</a>,
+          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity">MDN – Specificity</a></p>
+      </details>
     </main>
 
     <!-- Footer -->
